@@ -7,7 +7,7 @@ Se identificaron los requerimientos del proyecto, cuyo propósito era crear una 
 1. Permitiera al usuario ingresar un nombre de archivo y texto.
 2. Escribiera el contenido ingresado a un archivo.
 3. Ingresara el numero de veces (lineas) que se repite el texto.
-4. Mostrar el número vocales y consonantes totales del archivo.
+4. Mostrar el número de vocales y consonantes totales del archivo.
 
 ### Diseño de la interfaz gráfica
 1. **Preparación del entorno de trabajo**
