@@ -1,86 +1,111 @@
 ## Diseño de la solución propuesta
 La metodología que se usó en este proyecto fue la siguiente:
 
-1. **Preparación del entorno de trabajo:**
-   - Se verificará que Raspberry Pi 4 estuviera correctamente alimentada y funcional.
-   - Se instalarán las herramientas necesarias en la Raspberry Pi:  
-    -**Descargas necesarias:**
-      -Se descarga la applicación de Qt5 designer en: [Download PyQt5](https://build-system.fman.io/qt-designer-download), esto para realizar la interfaz gráfica que se importará. También se puede instalar PyQt5 utilizando los siguientes comandos:
-``` pip3 install PyQt5
-pip3 install pyqt5-tools ```
-   - Esto asume que se tiene python instalado. En caso de no ser así, visite el siguiente sitio: [Install Python](https://docs.python-guide.org/starting/install3/linux/) 
+### Análisis del problema
+Se identificaron los requerimientos del proyecto, cuyo propósito era crear una aplicación con interfaz gráfica que:
 
-2. **Modulos**
-- Se debe tener conocimiento de los siguientes modulos, ya que serán importantes para la comprensión del código importado desde PyQt designer. 
+1. Permitiera al usuario ingresar un nombre de archivo y texto.
+2. Escribiera el contenido ingresado a un archivo.
+3. Ingresara el numero de veces (lineas) que se repite el texto.
+4. Mostrar el número vocales y consonantes totales del archivo.
 
-QtCore − Core non-GUI classes used by other modules
+### Diseño de la interfaz gráfica
+1. **Preparación del entorno de trabajo**
+   - Se verificó que la Raspberry Pi 4 estuviera correctamente alimentada y funcional.
+   - Se instalaron las herramientas necesarias en la Raspberry Pi: 
 
-QtGui − Graphical user interface components
+   **Descargas necesarias**
+- Se descargó la aplicación de Qt5 Designer desde: [Download PyQt5](https://build-system.fman.io/qt-designer-download), la cual se utiliza para realizar la interfaz gráfica que será importada. También se puede instalar PyQt5 utilizando los siguientes comandos:
+```bash
+     pip3 install PyQt5
+     pip3 install pyqt5-tools
+     ```
+   - Esto asume que se tiene Python instalado. En caso de no ser así, se recomienda visitar el siguiente sitio para su instalación: [Install Python](https://docs.python-guide.org/starting/install3/linux/) 
 
-QtMultimedia − Classes for low-level multimedia programming
+2. **Módulos**
+   - Se deben tener conocimientos básicos de los siguientes módulos de PyQt5, ya que son importantes para comprender el funcionamiento de la interfaz gráfica generada por Qt Designer:
+     - **`QtCore`** − Clases principales no gráficas usadas por otros módulos.
+     - **`QtGui`** − Componentes para la interfaz gráfica de usuario.
+     - `QtMultimedia` − Clases para programación multimedia de bajo nivel.
+     - `QtNetwork` − Clases para programación de red.
+     - `QtOpenGL` − Clases con soporte para OpenGL.
+     - `QtScript` − Clases para ejecutar scripts de Qt.
+     - `QtSql` − Clases para integración de bases de datos SQL.
+     - `QtSvg` − Clases para mostrar archivos SVG.
+     - `QtWebKit` − Clases para renderizar y editar HTML.
+     - `QtXml` − Clases para manejar XML.
+     - **`QtWidgets`** − Clases para crear interfaces clásicas de escritorio.
+     - **`QtDesigner`** − Clases para extender Qt Designer
 
-QtNetwork − Classes for network programming
+3. Diseño en Qt Designer
+Utilizando **Qt Designer**, se diseñó la interfaz gráfica de usuario (GUI), compuesta por:
 
-QtOpenGL − OpenGL support classes
+- Tres campos de entrada (`QLineEdit`) para el nombre del archivo, texto a escribir, y número de líneas.
+- Tres campos de mensaje (`QTextBrowser`) como etiquetas descriptivas.
+- Un botón (`QPushButton`) para ejecutar la acción.
+- Dos etiquetas (`QLabel`) para mostrar resultados: número de vocales y consonantes.
 
-QtScript − Classes for evaluating Qt Scripts
-QtSql − Classes for database integration using SQL
+4. **Importar interfaz gráfica de PyQt Designer al código en Python**
+   - Para facilitar el desarrollo, se puede convertir el archivo `.ui`, del diseño generado en Qt Designer a un archivo `.py` mediante el siguiente comando:
 
-QtSvg − Classes for displaying the contents of SVG files
+     ```bash
+     pyuic5 -x nombre.ui -o nombre.py
+     ```
+     - En nuestro caso, la interfaz `ui4.ui` fue convertida al archivo `ui4.py`.
 
-QtWebKit − Classes for rendering and editing HTML
+5. **Desarrollo del backend:**
+   - Una vez importada la interfaz gráfica a Python `ui4.py`, se crea un nuevo archivo `.py` (en nuestro caso `Act4.py`) donde se programa la lógica que hará funcionar la interfaz, es decir, el backend.
+   - Para conectar ambos archivos, se debe importar el archivo generado por PyQt con la siguiente línea:
 
-QtXml − Classes for handling XML
+     ```python
+     from ui4 import *
+     ```
 
-QtWidgets − Classes for creating classic desktop-style UIs
+   > **Nota:** Ambos archivos deben estar en la misma carpeta para asegurar que la importación funcione correctamente
 
-QtDesigner − Classes for extending Qt Designer
+Se utilizaron:
 
-4. **Importar interfáz gráfica de PyQt designer a código en python**
-- Para realizar el código de una manera mas sencilla y productiva como se menciono antes se puede importar utilizando el siguiente comando en la terminal: `pyuic5.exe -x p1.ui -o p1.py` en windows ó `pyuic5.exe -x p1.ui -o p1.py` en Linux. Donde p1.ui corresponde al nombre del archivo en Qt Designer y p1.py es el nombre del nuevo archivo en python. En nuetsro caso: para la UI `ui4.py`
+- Funciones para escribir texto en archivos.
+- Funciones para leer el archivo y contar líneas, vocales y consonantes.
+- Conexión del botón de la GUI con estas funciones utilizando señales y slots de PyQt5.
 
-5. **Creación de la lógica**
-- Una vez importada la interfáz gráfica a python se crea un nuevo archivo .py, en nuestro caso Act4.py, que llevará el código que realiza la lógica en la inetrfáz gráfica. Esto se logra con la siguiente linea de código en este arhivo: `from ui4 import *`
-**Nota**: ambos archivos deben estar en la misma carpeta, esto para que al momento de hacer el import lo haga de manera correcta. 
+6. **Muestra de resultados en Raspberry Pi 4:**
 
-3. **Lectura de datos en la Raspberry Pi 4:**
-   - Se desarrollará el código en Python para enviar los mensajes por I2C a la pantalla OLED.
-   - Se imprimirán en la pantalla OLED los nombres de los integrantes del equipo.
-   - Se recibirá el mensaje que desee imprimir el usuario.
-   - Se imprimirá en la pantalla OLED el mensaje enviado por el usuario.
-
-4. **Verificación de la comunicación:**
-   - Se monitoreará la salida a través de la visualización de los nombres y el mensaje en la pantalla OLED para confirmar que los mensajes se transmitieran correctamente. 
+   ### Verificación de la interfaz:
+   - Se ejecuta el programa en la Raspberry Pi 4.
+   - La interfaz gráfica será visible y funcional.
+   - Se valida el funcionamiento general de la interfaz, comprobando que responde a los eventos programados.
 
 ---
 ## Entradas y Salidas
 
-### Entradas (Raspberry)
-  - Mensaje: el usuario a través del teclado de la computadora conectado a la Raspberry, puede enviar un mensaje no mayor a 50 caracteres.
+### Entradas 
+  - Nombre del archivo: un texto (`string`) que el usuario puede ingresar a través del teclado de la computadora utilizando un campo de entrada (`QLineEdit`). Este valor representa el nombre del archivo en el cual se escribirá el contenido proporcionado por el usuario.
+  - Texto a escribir: es un dato de tipo texto (`string`) que el usuario introduce mediante un campo de entrada (`QLineEdit`). Este contenido representa la información que se desea guardar dentro del archivo especificado.
+  - Número de líneas: es un campo de entrada (`QLineEdit`) de tipo número entero (`int`). Su propósito es que el usuario ingrese un número de veces que se repetirá el texto ingresado. 
 
-### Salidas (Raspberry)
-   - Nombres: enviar desde la Raspberry el nombre de los integrantes de su equipo de trabajo a la pantalla.
-   - Mensaje del usuario: enviar a imprimir el mensaje ingresado por el usuario.
+### Salidas 
+   - Número de vocales: es un valor mostrado mediante una etiqueta (`QLabel`) y corresponde a un número entero (`int`). Representa la cantidad total de vocales encontradas en el contenido del archivo.
 
-### Visualización (Pantalla OLED)
-  - Visualización de los nombres y mensajes enviados de la Raspberry a la pantalla OLED en orden, sin errores de transmisión.
-
+   - Número de consonantes: es un valor mostrado a través de una etiqueta (`QLabel`) y corresponde a un número entero (`int`). Indica la cantidad total de consonantes encontradas en el contenido del archivo.
 
 ---
 ## Condiciones de operación del experimento
 
 Las condiciones de operación del experimento son aquellas que se necesitan para operar y ejecutar de manera correcta el programa realizado. Estas son las siguientes:
-- Se debe tener instaladas las herramientas necesarias para la ejecución del código en la Raspberry Pi 4. 
-     * Estas son las siguientes: Python 3, y las librerías `PIL ` <sub>1</sub> , `adafruit_ssd1306 `<sub>2</sub>, `board`<sub>3</sub> y `busio` <sub>4</sub>
-- En la Raspberry Pi, debe estar habilitada la interfaz I2C. 
-- La conexión física entre la Raspberry Pi y la pantalla OLED debe realizarse correctamente usando jumpers, conectando los pines SDA y SCL de la pantalla a los pines GPIO correspondientes de la Raspberry Pi.
-- También se puede hacer el uso de comandos para verificar la correcta detección del dispositivo I2C:
-     ```bash $ i2cdetect -y 1 ```
-   - El cual muestra la dirección correspondiente a la pantalla OLED
+- Se debe tener instaladas las herramientas necesarias para la ejecución del programa:
+  * Python 3
+  * PyQt5
+  * pyuic5 (para convertir archivos `.ui` a código Python)
+- El sistema debe contar con un entorno gráfico funcional para mostrar la interfaz de usuario.
+- Se requiere acceso de escritura y lectura en el directorio donde se ejecuta el programa, ya que se crean y modifican archivos de texto.
 - El comando para ejecutar el script de Python:
      ```$ python oled.py```
 - Se necesita acceso a la terminal donde se ejecutará el programa.
-- Se debe garantizar que la resolución de la pantalla OLED sea de 128x64 píxeles y que sea compatible con la librería `adafruit_ssd1306 `.
+- El archivo `.ui` diseñado con Qt Designer debe ser convertido a `.py` utilizando el siguiente comando:
+  
+  ```bash
+  pyuic5 p1.ui -o p1.py
 ---
 ### Especificaciones del sistema
 
@@ -89,15 +114,29 @@ Las condiciones de operación del experimento son aquellas que se necesitan para
 - **Modo del sistema operativo:** 32 bits  
 - **Arquitectura del procesador:** ARMv8  
 - **Lenguaje usado en Raspberry:** Python 3 
-- **Interfaz habilitada:** I2C.
-- **Pantalla OLED** de 128x64 píxeles con comunicación I2C. 
-- **Librerías empleadas:** `PIL`, `adafruit_ssd1306`, `board`, `busio`, `time`. 
+- **Permisos de escritura:** El programa debe tener permisos para crear y modificar archivos en el directorio especificado.
+- **Formato de entrada válido:**
+  - El campo de nombre de archivo no debe estar vacío ni contener caracteres especiales no permitidos por el sistema operativo.
+  - El texto ingresado debe ser alfabético o contener caracteres válidos para evitar errores en el análisis.
+- **Ubicación de archivos:** Los archivos generados se almacenan en el mismo directorio donde se ejecuta el programa.
+- **Librerías empleadas:** `PyQt5`<sub>1</sub>, `sys`<sub>2</sub>, `os`<sub>3</sub>.
+- **Modo de ejecución:**  Interactivo, mediante GUI. 
+
+### Pruebas
+Se realizaron pruebas funcionales para comprobar el correcto funcionamiento de cada parte del sistema:
+
+- Escritura en archivo.
+- Lectura del número de líneas.
+- Cálculo de vocales y consonantes.
+
+Se validaron los resultados con distintos textos y nombres de archivo para asegurar estabilidad.
+
+### Estética y ajustes finales
+Se aplicaron estilos personalizados (CSS) para mejorar la presentación visual del programa, asegurando coherencia en los colores, tipografía y alineación.
 
 ---
-<sub>1</sub> `PIL` conocida actualmente como `Pillow` es una librería gratuita que permite la edición de imágenes directamente desde Python. En este proyecto, se utiliza para generar imágenes en blanco y negro que contienen texto, las cuales son posteriormente enviadas a la pantalla OLED para su visualización. 
+<sub>1</sub> `PyQt5` Es un conjunto de módulos de Python que permiten crear interfaces gráficas de usuario (GUI) usando las herramientas de Qt. Permite construir ventanas, botones, campos de texto, etiquetas y más. Se utilizó para diseñar e implementar la interfaz gráfica del programa.
 
-<sub>2</sub> `adafruit_ssd1306` es una librería específica para pantallas OLED que utilizan el controlador SSD1306. Básicamente lo que hace es comunicar con el microcontrolador para obtener los datos y enviarlos a la pantalla OLED para que dibuje esos datos.
+<sub>2</sub> `sys` es una librería estándar de Python que proporciona acceso a variables y funciones del sistema. Se usa, por ejemplo, para controlar argumentos pasados por consola o para cerrar correctamente la aplicación con `sys.exit()`.
 
-<sub>3</sub> `board` es una librería que proporciona acceso a las definiciones estándar de pines de la Raspberry Pi (como SCL, SDA, D4, etc.), facilitando la escritura de código y legibilidad al evitar el uso de números de pin directamente. En este proyecto, se usa para identificar los pines I2C.
-
-<sub>4</sub> `busio` es una librería que forma parte de Adafruit para controlar protocolos de comunicación como I2C. Se utiliza para inicializar y gestionar la conexión I2C entre la Raspberry Pi y la pantalla.
+<sub>3</sub> `os`  También es una librería estándar de Python. Proporciona funciones para interactuar con el sistema operativo, como manipular rutas de archivos, comprobar la existencia de archivos o directorios, y ejecutar comandos del sistema. En el proyecto, se puede usar para verificar si un archivo existe o para crear nuevas rutas.
