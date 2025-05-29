@@ -15,10 +15,7 @@ Se identificaron los requerimientos del proyecto, cuyo propósito era crear una 
    - Se instalaron las herramientas necesarias en la Raspberry Pi: 
 
    **Descargas necesarias**
-- Se descargó la aplicación de Qt5 Designer desde: [Download PyQt5](https://build-system.fman.io/qt-designer-download), la cual se utiliza para realizar la interfaz gráfica que será importada. También se puede instalar PyQt5 utilizando los siguientes comandos:
-```bash
-     pip3 install PyQt5 ```
-     ```pip3 install pyqt5-tools```
+- Se descargó la aplicación de Qt5 Designer desde: [Download PyQt5](https://build-system.fman.io/qt-designer-download), la cual se utiliza para realizar la interfaz gráfica que será importada. También se puede instalar PyQt5 utilizando los siguientes comandos: `pip3 install PyQt5 ` `pip3 install pyqt5-tools `
 
    - Esto asume que se tiene Python instalado. En caso de no ser así, se recomienda visitar el siguiente sitio para su instalación: [Install Python](https://docs.python-guide.org/starting/install3/linux/) 
 
