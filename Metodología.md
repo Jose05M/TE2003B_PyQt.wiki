@@ -97,12 +97,12 @@ Las condiciones de operación del experimento son aquellas que se necesitan para
 - El sistema debe contar con un entorno gráfico funcional para mostrar la interfaz de usuario.
 - Se requiere acceso de escritura y lectura en el directorio donde se ejecuta el programa, ya que se crean y modifican archivos de texto.
 - El comando para ejecutar el script de Python:
-     ```$ python oled.py```
+     ```$ python pyqt.py```
 - Se necesita acceso a la terminal donde se ejecutará el programa.
 - El archivo `.ui` diseñado con Qt Designer debe ser convertido a `.py` utilizando el siguiente comando:
   
   ```bash
-  pyuic5 p1.ui -o p1.py
+  pyuic5 nombre.ui -o nombre.py
 ---
 ### Especificaciones del sistema
 
