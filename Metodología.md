@@ -3,10 +3,45 @@ La metodología que se usó en este proyecto fue la siguiente:
 
 1. **Preparación del entorno de trabajo:**
    - Se verificará que Raspberry Pi 4 estuviera correctamente alimentada y funcional.
-   - Se instalarán las herramientas necesarias en la Raspberry Pi  (por ejemplo, para el uso de Python con `PIL`<sub>1</sub>  se utiliza ``` pip install pillow ```).
+   - Se instalarán las herramientas necesarias en la Raspberry Pi:  
+    -**Descargas necesarias:**
+      -Se descarga la applicación de Qt5 designer en: [Download PyQt5](https://build-system.fman.io/qt-designer-download), esto para realizar la interfaz gráfica que se importará. También se puede instalar PyQt5 utilizando los siguientes comandos:
+``` pip3 install PyQt5
+pip3 install pyqt5-tools ```
+   - Esto asume que se tiene python instalado. En caso de no ser así, visite el siguiente sitio: [Install Python](https://docs.python-guide.org/starting/install3/linux/) 
 
-2. **Conexión física de los dispositivos:**
-   - Se conectará la pantalla OLED a la Raspberry Pi utilizando jumpers con los pines designados para I2C.
+2. **Modulos**
+- Se debe tener conocimiento de los siguientes modulos, ya que serán importantes para la comprensión del código importado desde PyQt designer. 
+
+QtCore − Core non-GUI classes used by other modules
+
+QtGui − Graphical user interface components
+
+QtMultimedia − Classes for low-level multimedia programming
+
+QtNetwork − Classes for network programming
+
+QtOpenGL − OpenGL support classes
+
+QtScript − Classes for evaluating Qt Scripts
+QtSql − Classes for database integration using SQL
+
+QtSvg − Classes for displaying the contents of SVG files
+
+QtWebKit − Classes for rendering and editing HTML
+
+QtXml − Classes for handling XML
+
+QtWidgets − Classes for creating classic desktop-style UIs
+
+QtDesigner − Classes for extending Qt Designer
+
+4. **Importar interfáz gráfica de PyQt designer a código en python**
+- Para realizar el código de una manera mas sencilla y productiva como se menciono antes se puede importar utilizando el siguiente comando en la terminal: `pyuic5.exe -x p1.ui -o p1.py` en windows ó `pyuic5.exe -x p1.ui -o p1.py` en Linux. Donde p1.ui corresponde al nombre del archivo en Qt Designer y p1.py es el nombre del nuevo archivo en python. En nuetsro caso: para la UI `ui4.py`
+
+5. **Creación de la lógica**
+- Una vez importada la interfáz gráfica a python se crea un nuevo archivo .py, en nuestro caso Act4.py, que llevará el código que realiza la lógica en la inetrfáz gráfica. Esto se logra con la siguiente linea de código en este arhivo: `from ui4 import *`
+**Nota**: ambos archivos deben estar en la misma carpeta, esto para que al momento de hacer el import lo haga de manera correcta. 
 
 3. **Lectura de datos en la Raspberry Pi 4:**
    - Se desarrollará el código en Python para enviar los mensajes por I2C a la pantalla OLED.
