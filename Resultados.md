@@ -12,7 +12,7 @@ Una vez ejecutado el programa, se obtuvieron los siguientes resultados.
     </tr>
 </table>
 
-Como se observa en las imágenes anteriores la interfaz obtenida cumple con los requisitos preestablecidos, ya que permite le permite al usuario llenar el espacio, con el nombre del archivo que se va a crear, el texto que se va a escribir en el archivo y el número de veces que se van a escribir el texto indicado en el archivo. Asimismo, después de llenar los espacios, el usuario puede dar click en el botón "Analizar" y el programa entrega como resultado el número de vocales y consonantes que contiene el archivo creado.
+Como se observa en las imágenes anteriores la interfaz obtenida cumple con los requisitos preestablecidos, ya que le permite al usuario llenar el espacio, con el nombre del archivo que se va a crear, el texto que se va a escribir en el archivo y el número de veces que se van a escribir el texto indicado en el archivo. Asimismo, después de llenar los espacios, el usuario puede dar click en el botón "Analizar" y el programa entrega como resultado el número de vocales y consonantes que contiene el archivo creado.
 
 Además, en la imagen mostrada a la derecha se muestra un ejemplo del uso de la interfaz donde el nombre del archivo es "hola", el texto a escribir es "leehan" y el número de líneas en archivo es 10. De este modo, se genera el archivo como se muestra a continuación, y el programa regresa como resultado que el número de vocales y consonantes que contiene el archivo creado es 30 para ambos casos.
 
