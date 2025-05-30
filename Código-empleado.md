@@ -16,7 +16,7 @@ El código emplea la importación de tres librerías de PyQt5: `QtCore`, `QtGui`
 - `QtGui` gestiona los elementos visuales como colores, fuentes e iconos.  
 - `QtWidgets` proporciona los componentes gráficos como botones, cuadros de texto y otros widgets necesarios para construir la interfaz de usuario.
 
-### Clase Ui_MainWindow
+### Clase `Ui_MainWindow`
 
 
 # codigo 2
