@@ -97,6 +97,7 @@ def __init__(self, *args, **kwargs):
 
 Una vez declarada la clase, se define el método `__init__` el cual inicializa la ventana principal y configura la interfaz utilizando `setupUi`. Este obtiene los textos iniciales de los widgets de entrada `int1`, `int2` e `int3`. También conecta la señal de clic del botón `pushButton` con el método `onClicked`, que se encarga de manejar la acción cuando se presiona este botón.
 
+###  `Método num_vocales(self)`
 
 ```Python
 def num_vocales(self):
