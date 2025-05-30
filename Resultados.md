@@ -62,7 +62,7 @@ A continuación se presenta un resumen de la comparación de los resultados espe
 ---
 ### Definición de errores
 
-Podemos ver que los resultados obtennidos fueron correctos y coincidieron con los esperados; sin embargo, se consideraron posibles fuentes de error que podrían afectar el funcionamiento del programa, a continuación se muestran los siguientes:
+Podemos ver que los resultados obtenidos fueron correctos y coincidieron con los esperados; sin embargo, se consideraron posibles fuentes de error que podrían afectar el funcionamiento del programa, a continuación se muestran los siguientes:
 
 - **Uso de caracteres especiales:** el programa contempla un texto que contenga vocales y consonantes sin carácteres especiales, y si bien, contempla el uso de la letra ñ como consonante, no es capaz de detectar caractéres especiales como carácteres con acentos o diéresis.
 - **Errores en el uso de librerías:** es importante detectar que previo al uso del programa, se tengan instaladas las herramientas y librerías utilizadas.
