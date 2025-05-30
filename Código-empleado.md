@@ -10,7 +10,11 @@ Este proceso convierte el archivo `.ui` (archivo que describe visualmente la int
 
 La interfaz se basa en la biblioteca _PyQt5_, que es un binding (enlace) de Qt5 para Python. Este archivo contiene una clase llamada `Ui_MainWindow`, que define widgets, botones, etiquetas, cuadros de texto, y su disposición dentro de una ventana principal.
 
-
+### Librerías
+El código emplea la importación de tres librerías de PyQt5: `QtCore`, `QtGui` y `QtWidgets`.  
+- `QtCore` permite el manejo de eventos y la comunicación interna entre objetos. Es la base para el control y la comunicación interna entre objetos en una aplicación PyQt.
+- `QtGui` gestiona los elementos visuales como colores, fuentes e iconos.  
+- `QtWidgets` proporciona los componentes gráficos como botones, cuadros de texto y otros widgets necesarios para construir la interfaz de usuario.
 
 
 # codigo 2
