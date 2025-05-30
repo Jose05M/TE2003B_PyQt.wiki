@@ -44,6 +44,17 @@ font-family: Arial;
 Esta función se encarga principalmente de "traducir" los textos de los widgets, etiquetas y botones, permitiendo que la interfaz pueda soportar múltiples idiomas.  Dentro de esta función también se asignan los textos visibles a cada componente, como títulos, nombres de los botones o las etiquetas, utilizando el método `setText()`. Esto permite que los textos puedan cambiar dinámicamente según el idioma configurado.
 
 ### Bloque principal (main)
+El bloque main es el princiapal encargado de inicializar y ejecutar la aplicación desarrollada con PyQt.  Este bloque representa el punto de entrada fundamental en cualquier aplicación basada en PyQt, configurándola mediante el método `setupUi()`. La ventana se muestra con el método `.show()`. Finalmente, se ejecuta el bucle de eventos con `app.exec_()`, lo cual mantiene la aplicación corriendo y permite que responda a las interacciones del usuario.
 
 
+``` python
+if __name__ == "__main__":
+    import sys
+    app = QtWidgets.QApplication(sys.argv)
+    MainWindow = QtWidgets.QMainWindow()
+    ui = Ui_MainWindow()
+    ui.setupUi(MainWindow)
+    MainWindow.show()
+    sys.exit(app.exec_())
+```
 # codigo 2
