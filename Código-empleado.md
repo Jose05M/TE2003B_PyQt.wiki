@@ -35,20 +35,6 @@ Esta función se encarga principalmente de "traducir" los textos de los widgets,
 def retranslateUi(self, MainWindow):
 ``` 
 
-### Bloque principal (main)
-El bloque main es el princiapal encargado de inicializar y ejecutar la aplicación desarrollada con PyQt.  Este bloque representa el punto de entrada fundamental en cualquier aplicación basada en PyQt, configurándola mediante el método `setupUi()`. La ventana se muestra con el método `.show()`. Finalmente, se ejecuta el bucle de eventos con `app.exec_()`, lo cual mantiene la aplicación corriendo y permite que responda a las interacciones del usuario.
-
-``` python
-if __name__ == "__main__":
-    import sys
-    app = QtWidgets.QApplication(sys.argv)
-    MainWindow = QtWidgets.QMainWindow()
-    ui = Ui_MainWindow()
-    ui.setupUi(MainWindow)
-    MainWindow.show()
-    sys.exit(app.exec_())
-```
-
 ### Estilos CSS aplicados en la interfaz
 
 Al momenro de crear el archivo desde PyQt designer se editó utilizando estilos CSS para dar formato visual a los widgets Primero comenzamos cambiando el fondo de la interfaz y usando `self.centralwidget.setStyleSheet("background-color: #396348;")` se establecion un estilo al color de fondo.
@@ -198,6 +184,20 @@ Y finalmente se usaron 2 campos de mensaje `(QTextBrowser)` y 2 etiquetas `(QLab
         """)
 ```
 Con los cambios anteriores, la interfaz gráfica se ve más agradable a la vista. El código completo donde se hicieron estos cambios se encuentra en [interfaz ui4.ui](https://github.com/Jose05M/TE2003B_PyQt/blob/main/ui4.py)
+
+### Bloque principal (main)
+El bloque main es el princiapal encargado de inicializar y ejecutar la aplicación desarrollada con PyQt.  Este bloque representa el punto de entrada fundamental en cualquier aplicación basada en PyQt, configurándola mediante el método `setupUi()`. La ventana se muestra con el método `.show()`. Finalmente, se ejecuta el bucle de eventos con `app.exec_()`, lo cual mantiene la aplicación corriendo y permite que responda a las interacciones del usuario.
+
+``` python
+if __name__ == "__main__":
+    import sys
+    app = QtWidgets.QApplication(sys.argv)
+    MainWindow = QtWidgets.QMainWindow()
+    ui = Ui_MainWindow()
+    ui.setupUi(MainWindow)
+    MainWindow.show()
+    sys.exit(app.exec_())
+```
 
 
 # Act4.py
