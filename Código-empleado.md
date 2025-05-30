@@ -1,4 +1,5 @@
 # ui4.py
+---
 
 ### Descripción del archivo ui4.py
 
@@ -80,6 +81,7 @@ Se identificaron 3 campos de mensaje `(QTextBrowser)` como etiquetas para indica
         """)
 ```
 Además, se identificaron 3 campos de entrada `(QLineEdit)` en donde el usuario podrá ingresar el nombre del archivo, texto a escribir y el número de líneas. Dichos campos  de entrada se llamaron int1, int2 e int3 respectivamente. Y se le añadió color, tipo y tamaño de letra a los campos de entrada, agregando las siguientes líneas de código correspondiente:
+
   * int1 (campo de entrada para el nombre del archivo)
 ```python
         self.int1 = QtWidgets.QLineEdit(self.verticalLayoutWidget_2)
@@ -131,7 +133,7 @@ Incluido a eso se identificó un botón `(QPushButton)` que será utilizado para
 ```
 Y finalmente se usaron 2 campos de mensaje `(QTextBrowser)` y 2 etiquetas `(QLabel)` para indicar en el número de vocales y número de consonantes y el espacio en donde se mostraran esos valores. Y al igual es los demás, se le modificó el color, tamaño y tipo de texto de estos campos.
 
-  *msg4 (campo para indicar el número de vocales)
+  * msg4 (campo para indicar el número de vocales)
 ```python
         self.msg4 = QtWidgets.QTextBrowser(self.verticalLayoutWidget_7)
         self.msg4.setObjectName("msg4")
