@@ -68,4 +68,3 @@ Podemos ver que los resultados obtennidos fueron correctos y coincidieron con lo
 - **Errores en el uso de librerías:** es importante detectar que previo al uso del programa, se tengan instaladas las herramientas y librerías utilizadas.
 
 ---
-### Condiciones del experimento
