@@ -47,7 +47,8 @@ Se deben tener conocimientos básicos de los siguientes módulos de **PyQt5**, y
 - Dos etiquetas (`QLabel`) para mostrar resultados: número de vocales y consonantes.
 
 4. **Importar interfaz gráfica de PyQt Designer al código en Python**
-   Para facilitar el desarrollo, se puede convertir el archivo `.ui`, del diseño generado en Qt Designer a un archivo `.py` mediante el siguiente comando:
+   
+Para facilitar el desarrollo, se puede convertir el archivo `.ui`, del diseño generado en Qt Designer a un archivo `.py` mediante el siguiente comando:
 
      ```bash
      pyuic5 -x nombre.ui -o nombre.py
