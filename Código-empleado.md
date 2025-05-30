@@ -17,7 +17,7 @@ El código emplea la importación de tres librerías de PyQt5: `QtCore`, `QtGui`
 - `QtWidgets` proporciona los componentes gráficos como botones, cuadros de texto y otros widgets necesarios para construir la interfaz de usuario.
 
 ### Clase `Ui_MainWindow`
-En el código `class Ui_MainWindow(object)` la clase es la principal en el programa de PyQt, ya que define la interfaz gráfica principal de la aplicación. Esta clase contiene la definición de todos los widgets, como por ejemplo, botones, texto, etiquetas, layouts, y en general su configuración visual. La cual se encarga de organizar los elementos en la ventana principal.
+En el código `class Ui_MainWindow(object)` es la principal (clase) en el programa de PyQt, ya que define la interfaz gráfica principal de la aplicación. Esta clase contiene la definición de todos los widgets, como por ejemplo, botones, texto, etiquetas, layouts, y en general su configuración visual. La cual se encarga de organizar los elementos en la ventana principal.
 
 
 # codigo 2
