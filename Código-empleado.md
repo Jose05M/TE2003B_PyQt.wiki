@@ -1,4 +1,6 @@
-# Descripción del archivo ui4.py
+# ui4.py
+
+### Descripción del archivo ui4.py
 
 Este archivo contiene el código Python generado automáticamente a partir de una interfaz gráfica diseñada con **Qt Designer**, una herramienta visual para crear interfaces gráficas de usuario (GUI). La conversión se realizó utilizando el siguiente comando:
 
