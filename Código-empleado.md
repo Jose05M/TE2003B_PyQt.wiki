@@ -30,19 +30,33 @@ Los atributos y widgets son definidos como atributos de la instancia usando `sel
 
 -** Descripción **
     - `self.centralwidget` : Widget contenedor central del `MainWindow` que agrupa todos los demás widgets.  
-    - `self.verticalLayoutWidget` : Widget que contiene el layout vertical `self.Layout1`.  
+
+    - `self.verticalLayoutWidget` : Widget que contiene el layout vertical `self.Layout1`. 
+ 
     - `self.Layout1`: Layout vertical para contener widgets relacionados al texto "Nombre del archivo".
+
     - `self.msg1` : Widget `QTextBrowser` que muestra el texto fijo "Nombre del archivo" con estilos de fondo, fuente y color personalizados.  Forma parte del layout `self.Layout1`.
+
     - `self.verticalLayoutWidget_2` : Widget que contiene el layout vertical `self.Recibo1`. Incluye la posición para entrada de texto.
+
     - `self.Recibo1` : Layout vertical que contiene la caja de texto para entrada del nombre del archivo.
+
     - `self.int1` : Widget `QLineEdit` que permite al usuario ingresar texto (nombre del archivo).  
+
     -`self.verticalLayoutWidget_3` : Widget que contiene el layout vertical `self.Recibo2`. 
+
     - `self.Recibo2`: Layout vertical que contiene la caja de texto para entrada secundaria (campo `int2`).
+
     -`self.int2`: Widget `QLineEdit` que permite al usuario ingresar texto para un segundo dato.
+
     -`self.verticalLayoutWidget_4` : Widget que contiene el layout vertical `self.Layout2`.  
+
     - `self.Layout2` : Layout vertical para contener texto indicativo "Texto a escribir".
+
     - `self.msg2`: Widget `QTextBrowser` que muestra el texto fijo "Texto a escribir".
+
     - `self.verticalLayoutWidget_5`  : Widget que contiene un layout vertical para otra entrada de texto.  
+
 
 
 # codigo 2
