@@ -283,7 +283,7 @@ Este método hace lo mismo que el metodo anterior, lee el archivo y cuenta el nu
 
 ###  `Método onClicked(self)`
 
-Finalmete, cuando el boton es presionado, este metodo obtiene los textos introducidos por el usuario. Obtiene el nombre del archivo, el texto a escrbir y el numero de veces a repetir el texto. Luego crea un archivo de texto (en caso de que el archivo ya existe, lo abrirá y sobreescrbirá en ál) con el nombre leido, y usando un ciclo for escribe el texto `n` veces agregando un salto de linea despues de cada escritura. Finalmente, despues de haber escrito las veces necesaras, se cierrra el archivo y mandamos a llamar los metodos `self.num_vocales()` y `self.num_consonantes()` respectivamente.
+Cuando el boton es presionado, este metodo obtiene los textos introducidos por el usuario. Obtiene el nombre del archivo, el texto a escrbir y el numero de veces a repetir el texto. Luego crea un archivo de texto (en caso de que el archivo ya existe, lo abrirá y sobreescrbirá en ál) con el nombre leido, y usando un ciclo for escribe el texto `n` veces agregando un salto de linea despues de cada escritura. Finalmente, despues de haber escrito las veces necesaras, se cierrra el archivo y mandamos a llamar los metodos `self.num_vocales()` y `self.num_consonantes()` respectivamente.
 
 ```python
         def onClicked(self):
@@ -301,3 +301,16 @@ Finalmete, cuando el boton es presionado, este metodo obtiene los textos introdu
 ```
 
    > **Nota:** Cabe destacar que al ingresar un texto, este deber ser simple que no contenga signos de puntuación, caracteres especiales ni letras acentuadas. Esto permite que el conteo de vocales sea directo, sin necesidad de considerar variantes como vocales con tilde o caracteres Unicode complejos.
+
+
+Bloque principal MAIN
+
+Finalmente el bloque Main, el cual es el punto de entrada principal del programa. Se encarga de gestionar la ejecución de la aplicación. Se instancia la ventana principal y se muestra en pantalla para así ejecutarse el bucle de eventos mediante `app.exec_()`, lo que permite que la aplicación se mantenga activa y responda a las interacciones del usuario de manera corrceta
+
+```python        
+if __name__ == "__main__":
+    app = QtWidgets.QApplication([])
+    window = Ui_MainWindow()
+    window.show()
+    app.exec_()
+```
