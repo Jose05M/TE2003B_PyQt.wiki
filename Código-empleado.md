@@ -303,7 +303,7 @@ Cuando el boton es presionado, este metodo obtiene los textos introducidos por e
    > **Nota:** Cabe destacar que al ingresar un texto, este deber ser simple que no contenga signos de puntuación, caracteres especiales ni letras acentuadas. Esto permite que el conteo de vocales sea directo, sin necesidad de considerar variantes como vocales con tilde o caracteres Unicode complejos.
 
 
-###  Bloque principal MAIN
+###  Bloque principal (main)
 
 Finalmente el bloque Main, el cual es el punto de entrada principal del programa. Se encarga de gestionar la ejecución de la aplicación. Se instancia la ventana principal y se muestra en pantalla para así ejecutarse el bucle de eventos mediante `app.exec_()`, lo que permite que la aplicación se mantenga activa y responda a las interacciones del usuario de manera corrceta
 
