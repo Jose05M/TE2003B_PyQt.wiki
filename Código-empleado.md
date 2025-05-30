@@ -28,8 +28,6 @@ Este metodo es el que inicializa y configura la ventana principal (MainWindow) y
 Los atributos y widgets son definidos como atributos de la instancia usando `self.*`. Esto permite que cada widget sea accesible en cualquier método de la clase para modificar su comportamiento, estado o propiedades.
 - Por ejemplo, si se crea un botón llamado `pushButton` y se asigna a `self.pushButton`, este botón puede ser referenciado y manipulado en otros métodos como `self.pushButton.setText("Nuevo texto")` o `self.pushButton.clicked.connect(funcion)`.
 
-## Descripción
-
 - `self.centralwidget`: Widget contenedor central del `MainWindow` que agrupa todos los demás widgets.
 
 - `self.verticalLayoutWidget`: Widget que contiene el layout vertical `self.Layout1`.
