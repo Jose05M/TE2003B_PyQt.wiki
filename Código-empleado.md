@@ -28,58 +28,21 @@ Este metodo es el que inicializa y configura la ventana principal (MainWindow) y
 Los atributos y widgets son definidos como atributos de la instancia usando `self.*`. Esto permite que cada widget sea accesible en cualquier método de la clase para modificar su comportamiento, estado o propiedades.
 - Por ejemplo, si se crea un botón llamado `pushButton` y se asigna a `self.pushButton`, este botón puede ser referenciado y manipulado en otros métodos como `self.pushButton.setText("Nuevo texto")` o `self.pushButton.clicked.connect(funcion)`.
 
-- Descripción 
-    - **self.centralwidget**  
-  Widget contenedor central del `MainWindow` que agrupa todos los demás widgets.  
-  Establece el fondo color verde oscuro (`#396348`).
-
-- **self.verticalLayoutWidget**  
-  Widget que contiene el layout vertical `self.Layout1`.  
-  Ubicación: cerca del centro arriba (posición y tamaño definidos).
-
-- **self.Layout1**  
-  Layout vertical para contener widgets relacionados al texto "Nombre del archivo".
-
-- **self.msg1**  
-  Widget `QTextBrowser` que muestra el texto fijo "Nombre del archivo" con estilos de fondo, fuente y color personalizados.  
-  Forma parte del layout `self.Layout1`.
-
-- **self.verticalLayoutWidget_2**  
-  Widget que contiene el layout vertical `self.Recibo1`.  
-  Ubicación: lado izquierdo, posición para entrada de texto.
-
-- **self.Recibo1**  
-  Layout vertical que contiene la caja de texto para entrada del nombre del archivo.
-
-- **self.int1**  
-  Widget `QLineEdit` que permite al usuario ingresar texto (nombre del archivo).  
-  Estilizado con colores y fuente en negrita.
-
-- **self.verticalLayoutWidget_3**  
-  Widget que contiene el layout vertical `self.Recibo2`.  
-  Ubicación: debajo del anterior, para entrada adicional.
-
-- **self.Recibo2**  
-  Layout vertical que contiene la caja de texto para entrada secundaria (campo `int2`).
-
-- **self.int2**  
-  Widget `QLineEdit` que permite al usuario ingresar texto para un segundo dato.
-
-- **self.verticalLayoutWidget_4**  
-  Widget que contiene el layout vertical `self.Layout2`.  
-  Ubicación: a la derecha de las cajas de texto.
-
-- **self.Layout2**  
-  Layout vertical para contener texto indicativo "Texto a escribir".
-
-- **self.msg2**  
-  Widget `QTextBrowser` que muestra el texto fijo "Texto a escribir" con estilos similares a `msg1`.
-
-- **self.verticalLayoutWidget_5**  
-  Widget que contiene un layout vertical para otra entrada de texto.  
-  (No especificada en el fragmento, se puede completar según código completo).
-
-
+-** Descripción **
+    - `self.centralwidget` : Widget contenedor central del `MainWindow` que agrupa todos los demás widgets.  
+    - `self.verticalLayoutWidget` : Widget que contiene el layout vertical `self.Layout1`.  
+    - `self.Layout1`: Layout vertical para contener widgets relacionados al texto "Nombre del archivo".
+    - `self.msg1` : Widget `QTextBrowser` que muestra el texto fijo "Nombre del archivo" con estilos de fondo, fuente y color personalizados.  Forma parte del layout `self.Layout1`.
+    - `self.verticalLayoutWidget_2` : Widget que contiene el layout vertical `self.Recibo1`. Incluye la posición para entrada de texto.
+    - `self.Recibo1` : Layout vertical que contiene la caja de texto para entrada del nombre del archivo.
+    - `self.int1` : Widget `QLineEdit` que permite al usuario ingresar texto (nombre del archivo).  
+    -`self.verticalLayoutWidget_3` : Widget que contiene el layout vertical `self.Recibo2`. 
+    - `self.Recibo2`: Layout vertical que contiene la caja de texto para entrada secundaria (campo `int2`).
+    -`self.int2`: Widget `QLineEdit` que permite al usuario ingresar texto para un segundo dato.
+    -`self.verticalLayoutWidget_4` : Widget que contiene el layout vertical `self.Layout2`.  
+    - `self.Layout2` : Layout vertical para contener texto indicativo "Texto a escribir".
+    - `self.msg2`: Widget `QTextBrowser` que muestra el texto fijo "Texto a escribir".
+    - `self.verticalLayoutWidget_5`  : Widget que contiene un layout vertical para otra entrada de texto.  
 
 
 # codigo 2
