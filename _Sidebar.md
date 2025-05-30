@@ -1,4 +1,4 @@
-### [1. Descripción](https://github.com/Jose05M/TE2003B_PyQt/wiki)
+### [1. Descripción](https://github.com/Jose05M/TE2003B_PyQt/wiki#descripci%C3%B3n)
 ### [2. Metodología](https://github.com/Jose05M/TE2003B_PyQt/wiki/Metodolog%C3%ADa)
 ### [3. Código empleado](https://github.com/Jose05M/TE2003B_PyQt/wiki/C%C3%B3digo-empleado)
 ### [4. Resultados](https://github.com/Jose05M/TE2003B_PyQt/wiki/Resultados)
