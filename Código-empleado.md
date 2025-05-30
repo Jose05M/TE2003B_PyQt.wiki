@@ -240,6 +240,8 @@ Una vez declarada la clase, se define el método `__init__` el cual inicializa l
 
 ###  `Método num_vocales(self)`
 
+Este método lee el archivo cuyo nombre se obtiene del campo de entrada `int1`, agregando la extensión `.txt`. Para contar correctamente la cantidad total de vocales (a, e, i, o, u), convierte todo el texto del archivo a minúsculas, evitando así errores por el uso de mayúsculas. Finalmente, muestra el resultado del conteo en el widget `out1`. 
+
 ```Python
 def num_vocales(self):
                 name = self.int1.text()
@@ -257,3 +259,5 @@ def num_vocales(self):
                 f.close()
                 self.out1.setText(f"{count}")
 ```
+
+Nota: Cabe destacar que al ingresar un texto, este deber ser simple que no contenía signos de puntuación, caracteres especiales ni letras acentuadas. Esto permitió que el conteo de vocales fuera más directo, sin necesidad de considerar variantes como vocales con tilde o caracteres Unicode complejos.
