@@ -36,6 +36,7 @@ Se deben tener conocimientos básicos de los siguientes módulos de **PyQt5**, y
 - **`QtWidgets`** – Clases para crear interfaces clásicas de escritorio.  
 - **`QtDesigner`** – Clases para extender Qt Designer.
 
+
 3. Diseño en Qt Designer
 
    Utilizando **Qt Designer**, se diseñó la interfaz gráfica de usuario (GUI), compuesta por:
