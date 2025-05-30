@@ -19,7 +19,7 @@ Se identificaron los requerimientos del proyecto, cuyo propósito era crear una 
 
    - Esto asume que se tiene Python instalado. En caso de no ser así, se recomienda visitar el siguiente sitio para su instalación: [Install Python](https://docs.python-guide.org/starting/install3/linux/) 
 
- 2. Módulos
+ 2. **Módulos**
 
 Se deben tener conocimientos básicos de los siguientes módulos de **PyQt5**, ya que son importantes para comprender el funcionamiento de la interfaz gráfica generada por **Qt Designer**:
 
@@ -37,7 +37,7 @@ Se deben tener conocimientos básicos de los siguientes módulos de **PyQt5**, y
 - **`QtDesigner`** – Clases para extender Qt Designer.
 
 
-3. Diseño en Qt Designer
+3. **Diseño en Qt Designer**
 
    Utilizando **Qt Designer**, se diseñó la interfaz gráfica de usuario (GUI), compuesta por:
 
