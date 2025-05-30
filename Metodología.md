@@ -81,14 +81,14 @@ Se utilizaron:
 ## Entradas y Salidas
 
 ### Entradas 
-  - Nombre del archivo: un texto (`string`) que el usuario puede ingresar a través del teclado de la computadora utilizando un campo de entrada (`QLineEdit`). Este valor representa el nombre del archivo en el cual se escribirá el contenido proporcionado por el usuario.
-  - Texto a escribir: es un dato de tipo texto (`string`) que el usuario introduce mediante un campo de entrada (`QLineEdit`). Este contenido representa la información que se desea guardar dentro del archivo especificado.
-  - Número de líneas: es un campo de entrada (`QLineEdit`) de tipo número entero (`int`). Su propósito es que el usuario ingrese un número de veces que se repetirá el texto ingresado. 
+  - **Nombre del archivo:** un texto (`string`) que el usuario puede ingresar a través del teclado de la computadora utilizando un campo de entrada (`QLineEdit`). Este valor representa el nombre del archivo en el cual se escribirá el contenido proporcionado por el usuario.
+  - **Texto a escribir:** es un dato de tipo texto (`string`) que el usuario introduce mediante un campo de entrada (`QLineEdit`). Este contenido representa la información que se desea guardar dentro del archivo especificado.
+  - **Número de líneas:** es un campo de entrada (`QLineEdit`) de tipo número entero (`int`). Su propósito es que el usuario ingrese un número de veces que se repetirá el texto ingresado. 
 
 ### Salidas 
-   - Número de vocales: es un valor mostrado mediante una etiqueta (`QLabel`) y corresponde a un número entero (`int`). Representa la cantidad total de vocales encontradas en el contenido del archivo.
+   - **Número de vocales:** es un valor mostrado mediante una etiqueta (`QLabel`) y corresponde a un número entero (`int`). Representa la cantidad total de vocales encontradas en el contenido del archivo.
 
-   - Número de consonantes: es un valor mostrado a través de una etiqueta (`QLabel`) y corresponde a un número entero (`int`). Indica la cantidad total de consonantes encontradas en el contenido del archivo.
+   - **Número de consonantes:** es un valor mostrado a través de una etiqueta (`QLabel`) y corresponde a un número entero (`int`). Indica la cantidad total de consonantes encontradas en el contenido del archivo.
 
 ---
 ## Condiciones de operación del experimento
