@@ -40,7 +40,7 @@ A continuación se presenta un resumen de la comparación de los resultados espe
   <tr>
     <td><img src=https://github.com/user-attachments/assets/60576eb0-75d5-47ea-b739-730f7d289e6a alt="Interfaz-esperada"></td>
     <td><img src=https://github.com/user-attachments/assets/7c7565f3-c6c6-4972-9d16-dd915fb45fef alt="Interfaz-obtenida"></td>
-    <td>La interfaz obtenida coincide con la interfaz esperada en estructura y funcionamiento; sin embargo, se le realizaron algunas modificaciones estéticas en cuanto colores y tipografía.</td>
+    <td>La interfaz obtenida coincide con la interfaz esperada en estructura y funcionamiento; sin embargo, se le realizaron algunas modificaciones estéticas en cuanto a colores y tipografía.</td>
   </tr>
   <tr>
     <td>Archivo generado:<br>Un archivo de texto con nombre, texto y número de líneas indicados por el usuario. Para el ejemplo propuesto, se debe llamar "hola.txt" y debe contener 10 líneas con el texto "leehan".</td>
