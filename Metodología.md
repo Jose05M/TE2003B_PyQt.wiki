@@ -19,22 +19,22 @@ Se identificaron los requerimientos del proyecto, cuyo propósito era crear una 
 
    - Esto asume que se tiene Python instalado. En caso de no ser así, se recomienda visitar el siguiente sitio para su instalación: [Install Python](https://docs.python-guide.org/starting/install3/linux/) 
 
-2. **Módulos**
+## 2. **Módulos**
 
-Se deben tener conocimientos básicos de los siguientes módulos de PyQt5, ya que son importantes para comprender el funcionamiento de la interfaz gráfica generada por Qt Designer:
+Se deben tener conocimientos básicos de los siguientes módulos de **PyQt5**, ya que son importantes para comprender el funcionamiento de la interfaz gráfica generada por **Qt Designer**:
 
-     - **`QtCore`** − Clases principales no gráficas usadas por otros módulos.
-     - **`QtGui`** − Componentes para la interfaz gráfica de usuario.
-     - `QtMultimedia` − Clases para programación multimedia de bajo nivel.
-     - `QtNetwork` − Clases para programación de red.
-     - `QtOpenGL` − Clases con soporte para OpenGL.
-     - `QtScript` − Clases para ejecutar scripts de Qt.
-     - `QtSql` − Clases para integración de bases de datos SQL.
-     - `QtSvg` − Clases para mostrar archivos SVG.
-     - `QtWebKit` − Clases para renderizar y editar HTML.
-     - `QtXml` − Clases para manejar XML.
-     - **`QtWidgets`** − Clases para crear interfaces clásicas de escritorio.
-     - **`QtDesigner`** − Clases para extender Qt Designer
+- **`QtCore`** – Clases principales no gráficas usadas por otros módulos.  
+- **`QtGui`** – Componentes para la interfaz gráfica de usuario.  
+- `QtMultimedia` – Clases para programación multimedia de bajo nivel.  
+- `QtNetwork` – Clases para programación de red.  
+- `QtOpenGL` – Clases con soporte para OpenGL.  
+- `QtScript` – Clases para ejecutar scripts de Qt.  
+- `QtSql` – Clases para integración de bases de datos SQL.  
+- `QtSvg` – Clases para mostrar archivos SVG.  
+- `QtWebKit` – Clases para renderizar y editar HTML.  
+- `QtXml` – Clases para manejar XML.  
+- **`QtWidgets`** – Clases para crear interfaces clásicas de escritorio.  
+- **`QtDesigner`** – Clases para extender Qt Designer.
 
 3. Diseño en Qt Designer
 
