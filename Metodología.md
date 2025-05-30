@@ -22,6 +22,7 @@ Se identificaron los requerimientos del proyecto, cuyo propósito era crear una 
 2. **Módulos**
 
 Se deben tener conocimientos básicos de los siguientes módulos de PyQt5, ya que son importantes para comprender el funcionamiento de la interfaz gráfica generada por Qt Designer:
+
      - **`QtCore`** − Clases principales no gráficas usadas por otros módulos.
      - **`QtGui`** − Componentes para la interfaz gráfica de usuario.
      - `QtMultimedia` − Clases para programación multimedia de bajo nivel.
