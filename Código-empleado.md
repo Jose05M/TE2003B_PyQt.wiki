@@ -19,5 +19,8 @@ El código emplea la importación de tres librerías de PyQt5: `QtCore`, `QtGui`
 ### Clase `Ui_MainWindow`
 En el código `class Ui_MainWindow(object)` es la principal (clase) en el programa de PyQt, ya que define la interfaz gráfica principal de la aplicación. Esta clase contiene la definición de todos los widgets, como por ejemplo, botones, texto, etiquetas, layouts, y en general su configuración visual. La cual se encarga de organizar los elementos en la ventana principal.
 
+### Método `setupUi(self, MainWindow)`
+Este metodo es el que inicializa y configura la ventana principal (MainWindow) y agrega todos los widgets, layouts, y estilos necesarios para la interfaz gráfica.
+- `MainWindow` es la instancia de `QMainWindow` donde se crean y organizan los elementos visuales.
 
 # codigo 2
