@@ -260,4 +260,4 @@ def num_vocales(self):
                 self.out1.setText(f"{count}")
 ```
 
-Nota: Cabe destacar que al ingresar un texto, este deber ser simple que no contenía signos de puntuación, caracteres especiales ni letras acentuadas. Esto permitió que el conteo de vocales fuera más directo, sin necesidad de considerar variantes como vocales con tilde o caracteres Unicode complejos.
+   > **Nota:** Cabe destacar que al ingresar un texto, este deber ser simple que no contenía signos de puntuación, caracteres especiales ni letras acentuadas. Esto permitió que el conteo de vocales fuera más directo, sin necesidad de considerar variantes como vocales con tilde o caracteres Unicode complejos.
