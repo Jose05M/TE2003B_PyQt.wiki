@@ -35,6 +35,7 @@ Se identificaron los requerimientos del proyecto, cuyo propósito era crear una 
      - **`QtDesigner`** − Clases para extender Qt Designer
 
 3. Diseño en Qt Designer
+
 Utilizando **Qt Designer**, se diseñó la interfaz gráfica de usuario (GUI), compuesta por:
 
 - Tres campos de entrada (`QLineEdit`) para el nombre del archivo, texto a escribir, y número de líneas.
