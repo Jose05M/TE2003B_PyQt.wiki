@@ -50,7 +50,7 @@ Se deben tener conocimientos básicos de los siguientes módulos de **PyQt5**, y
    
 Para facilitar el desarrollo, se puede convertir el archivo `.ui`, del diseño generado en Qt Designer a un archivo `.py` mediante el siguiente comando:
 
-     `pyuic5 -x nombre.ui -o nombre.py`
+`pyuic5 -x nombre.ui -o nombre.py`
 
 - En nuestro caso, la interfaz `ui4.ui` fue convertida al archivo `ui4.py`.
 
