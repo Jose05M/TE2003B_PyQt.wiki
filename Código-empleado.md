@@ -77,7 +77,41 @@ from PyQt5 import QtGui, QtCore
 from ui4 import *
 ``` 
 
+### Clase `Ui_MainWindow`
+
+Esta hereda de `QtWidgets.QMainWindow` y de la clase `Ui_MainWindow` del archivo `ui4.py`, la cual es la principal encargada de manejar la ventana y la lógica de la aplicación.
+
+###  Método `__init__(self, *args, **kwargs)`
+
+```Python
+def __init__(self, *args, **kwargs):
+                QtWidgets.QMainWindow.__init__(self, *args, **kwargs)
+                self.setupUi(self)
+
+                name = self.int1.text()
+                text = self.int2.text()
+                num = self.int3.text()
+                #-------------------------
+                self.pushButton.clicked.connect(self.onClicked)
+``` 
+
+Una vez declarada la clase, se define el método `__init__` el cual inicializa la ventana principal y configura la interfaz utilizando `setupUi`. Este obtiene los textos iniciales de los widgets de entrada `int1`, `int2` e `int3`. También conecta la señal de clic del botón `pushButton` con el método `onClicked`, que se encarga de manejar la acción cuando se presiona este botón.
 
 
-
-
+```Python
+def num_vocales(self):
+                name = self.int1.text()
+                name = name + ".txt"
+                vocales = "aeiou"
+                num_vocales = 0
+                count = 0
+                f = open(name, "r")
+                lines = (f.readlines())
+                for line in lines:
+                        line = line.lower()
+                        for i in line:
+                                if i in vocales:
+                                        count +=1
+                f.close()
+                self.out1.setText(f"{count}")
+```
