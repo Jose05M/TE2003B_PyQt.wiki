@@ -53,7 +53,7 @@ Para facilitar el desarrollo, se puede convertir el archivo `.ui`, del diseño g
      ```bash
      pyuic5 -x nombre.ui -o nombre.py
      ```
-     - En nuestro caso, la interfaz `ui4.ui` fue convertida al archivo `ui4.py`.
+- En nuestro caso, la interfaz `ui4.ui` fue convertida al archivo `ui4.py`.
 
 5. **Desarrollo del backend:**
    - Una vez importada la interfaz gráfica a Python `ui4.py`, se crea un nuevo archivo `.py` (en nuestro caso `Act4.py`) donde se programa la lógica que hará funcionar la interfaz, es decir, el backend.
