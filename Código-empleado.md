@@ -299,6 +299,8 @@ Cuando el boton es presionado, este metodo obtiene los textos introducidos por e
                 self.num_vocales()
                 self.num_consonantes()
 ```
+   > **Nota:** Cabe destacar que al ingresar un texto, este deber ser simple que no contenga signos de puntuación, caracteres especiales ni letras acentuadas. Esto permite que el conteo de vocales sea directo, sin necesidad de considerar variantes como vocales con tilde o caracteres Unicode complejos.
+
 
 ###  Bloque principal (main)
 
@@ -312,4 +314,3 @@ if __name__ == "__main__":
     app.exec_()
 ```
 
-   > **Nota:** Cabe destacar que al ingresar un texto, este deber ser simple que no contenga signos de puntuación, caracteres especiales ni letras acentuadas. Esto permite que el conteo de vocales sea directo, sin necesidad de considerar variantes como vocales con tilde o caracteres Unicode complejos.
