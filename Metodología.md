@@ -20,7 +20,7 @@ Se identificaron los requerimientos del proyecto, cuyo propósito era crear una 
    - Esto asume que se tiene Python instalado. En caso de no ser así, se recomienda visitar el siguiente sitio para su instalación: [Install Python](https://docs.python-guide.org/starting/install3/linux/) 
 
 2. **Módulos**
-   - Se deben tener conocimientos básicos de los siguientes módulos de PyQt5, ya que son importantes para comprender el funcionamiento de la interfaz gráfica generada por Qt Designer:
+   Se deben tener conocimientos básicos de los siguientes módulos de PyQt5, ya que son importantes para comprender el funcionamiento de la interfaz gráfica generada por Qt Designer:
      - **`QtCore`** − Clases principales no gráficas usadas por otros módulos.
      - **`QtGui`** − Componentes para la interfaz gráfica de usuario.
      - `QtMultimedia` − Clases para programación multimedia de bajo nivel.
@@ -36,7 +36,7 @@ Se identificaron los requerimientos del proyecto, cuyo propósito era crear una 
 
 3. Diseño en Qt Designer
 
-Utilizando **Qt Designer**, se diseñó la interfaz gráfica de usuario (GUI), compuesta por:
+   Utilizando **Qt Designer**, se diseñó la interfaz gráfica de usuario (GUI), compuesta por:
 
 - Tres campos de entrada (`QLineEdit`) para el nombre del archivo, texto a escribir, y número de líneas.
 - Tres campos de mensaje (`QTextBrowser`) como etiquetas descriptivas.
@@ -44,7 +44,7 @@ Utilizando **Qt Designer**, se diseñó la interfaz gráfica de usuario (GUI), c
 - Dos etiquetas (`QLabel`) para mostrar resultados: número de vocales y consonantes.
 
 4. **Importar interfaz gráfica de PyQt Designer al código en Python**
-   - Para facilitar el desarrollo, se puede convertir el archivo `.ui`, del diseño generado en Qt Designer a un archivo `.py` mediante el siguiente comando:
+   Para facilitar el desarrollo, se puede convertir el archivo `.ui`, del diseño generado en Qt Designer a un archivo `.py` mediante el siguiente comando:
 
      ```bash
      pyuic5 -x nombre.ui -o nombre.py
