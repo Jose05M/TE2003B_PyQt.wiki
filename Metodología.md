@@ -99,6 +99,7 @@ Las condiciones de operación del experimento son aquellas que se necesitan para
   * PyQt5
   * pyuic5 (para convertir archivos `.ui` a código Python)
 - El sistema debe contar con un entorno gráfico funcional para mostrar la interfaz de usuario.
+- Al ingresar un texto, este deber ser simple que no contenga signos de puntuación, caracteres especiales ni letras acentuadas. 
 - Se requiere acceso de escritura y lectura en el directorio donde se ejecuta el programa, ya que se crean y modifican archivos de texto.
 - El comando para ejecutar el script de Python:
      ```$ python Act4.py```
