@@ -71,7 +71,7 @@ Este archivo contiene el código Python que implementa el backend de la aplicaci
 ### Librerías
 El código presentado comienza con la importación de tres librerías `os`, `PyQt5.QtGui` y `PyQt5.QtCore`. El módulo `os` proporciona funcionalidades para interactuar con el sistema operativo. Por otro lado, `PyQt5.QtGui` y `PyQt5.QtCore` son módulos de PyQt que permiten gestionar aspectos gráficos, eventos y funcionalidades básicas de la interfaz. Finalmente, se importa `ui4` que es el módulo generado automáticamente por Qt Designer. 
 
-```
+```Python
 import os
 from PyQt5 import QtGui, QtCore
 from ui4 import *
