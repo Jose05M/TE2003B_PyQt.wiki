@@ -39,6 +39,10 @@ font-size: 14px;
 font-family: Arial;
 ```
 
+### Función `retranslateUi(self, MainWindow)`
+
+Esta función se encarga principalmente de "traducir" los textos de los widgets, etiquetas y botones, permitiendo que la interfaz pueda soportar múltiples idiomas.  Dentro de esta función también se asignan los textos visibles a cada componente, como títulos, nombres de los botones o las etiquetas, utilizando el método `setText()`. Esto permite que los textos puedan cambiar dinámicamente según el idioma configurado.
+
 
 
 # codigo 2
