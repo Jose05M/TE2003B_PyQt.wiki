@@ -70,9 +70,9 @@ Se utilizaron:
 - Funciones para leer el archivo y contar líneas, vocales y consonantes.
 - Conexión del botón de la GUI con estas funciones utilizando señales y slots de PyQt5.
 
-6. **Muestra de resultados en Raspberry Pi 4:**
+# # # Muestra de resultados en Raspberry Pi 4
 
-   ### Verificación de la interfaz:
+   Verificación de la interfaz:
    - Se ejecuta el programa en la Raspberry Pi 4.
    - La interfaz gráfica será visible y funcional.
    - Se valida el funcionamiento general de la interfaz, comprobando que responde a los eventos programados.
