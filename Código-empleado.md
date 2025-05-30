@@ -69,3 +69,15 @@ if __name__ == "__main__":
 Este archivo contiene el código Python que implementa el backend de la aplicación gráfica, que permite al usuario crear un archivo de texto con un contenido específico repetido varias veces. La interfaz cuenta con campos para ingresar el nombre del archivo, el texto a escribir y el número de repeticiones. Al guardar el archivo, la aplicación analiza el contenido generado para calcular y mostrar la cantidad de vocales y consonantes presentes en el archivo. La comunicación entre la interfaz gráfica y la lógica se realiza mediante métodos que leen y escriben en archivos de texto y actualizan los widgets de salida correspondientes.
 
 ### Librerías
+El código presentado comienza con la importación de tres librerías `os`, `PyQt5.QtGui` y `PyQt5.QtCore`. El módulo `os` proporciona funcionalidades para interactuar con el sistema operativo. Por otro lado, `PyQt5.QtGui` y `PyQt5.QtCore` son módulos de PyQt que permiten gestionar aspectos gráficos, eventos y funcionalidades básicas de la interfaz. Finalmente, se importa `ui4` que es el módulo generado automáticamente por Qt Designer. 
+
+```
+import os
+from PyQt5 import QtGui, QtCore
+from ui4 import *
+``` 
+
+
+
+
+
