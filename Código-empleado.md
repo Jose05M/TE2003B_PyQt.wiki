@@ -66,4 +66,6 @@ if __name__ == "__main__":
 
 ### Descripción del archivo ui4.py
 
+Este archivo contiene el código Python que implementa el backend de la aplicación gráfica, que permite al usuario crear un archivo de texto con un contenido específico repetido varias veces. La interfaz cuenta con campos para ingresar el nombre del archivo, el texto a escribir y el número de repeticiones. Al guardar el archivo, la aplicación analiza el contenido generado para calcular y mostrar la cantidad de vocales y consonantes presentes en el archivo. La comunicación entre la interfaz gráfica y la lógica se realiza mediante métodos que leen y escriben en archivos de texto y actualizan los widgets de salida correspondientes.
+
 ### Librerías
