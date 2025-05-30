@@ -29,7 +29,7 @@ Los atributos y widgets son definidos como atributos de la instancia usando `sel
 
 ### Estilos CSS aplicados en la interfaz
 
-Se utilizan estilos CSS para dar formato visual a los widgets, por ejemplo:
+Al momenro de crear el archivo desde PyQt designer se editó utilizando estilos CSS para dar formato visual a los widgets, por ejemplo:
 
 ```css
 background-color: #9AB7A1;
